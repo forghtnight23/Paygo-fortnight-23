@@ -27,7 +27,7 @@ export default function GroupsPage() {
   }
 
   const handleJoinTelegram = () => {
-    window.open("https://https://t.me/idredpay")
+    window.open("https://t.me/idredpay")
   }
 
   if (!userData) {
